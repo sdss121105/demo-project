@@ -1,0 +1,20 @@
+<h3>Welcome to My page</h3>
+<!--<a href="{% url 'aboutus' %}">About us</a><br>
+<a href="{% url 'servicepage' %}">Service Page</a><br>
+<a href="{% url 'contactus' %}">Contact us</a><br>
+Name={{name}}<br>
+Roll no={{stud_id}}<br>
+Mail id={{mail_id}}<br>
+college={{college}}<br>
+Phone no={{phone_no}}<br>-->
+<!--jinja pattern-->
+
+
+<form action="{% url 'add' %}" method="GET">
+   {% csrf_token %}
+  <label for="fname">Enter First value:</label>
+  <input type="text" id="fname" name="fvalue1"><br><br>
+  <label for="lname">Enter Second value:</label>
+  <input type="text" id="lname" name="fvalue2"><br><br>
+  <input type="submit" value="Submit">
+</form>
